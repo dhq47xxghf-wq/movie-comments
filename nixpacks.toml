@@ -1,5 +1,0 @@
-# Этот файл говорит Railway (сборщику Nixpacks) установить системную
-# библиотеку libpq — без неё Python-пакет psycopg2 не может подключиться
-# к PostgreSQL и падает с ошибкой "libpq.so.5: cannot open shared object file".
-[phases.setup]
-aptPkgs = ["libpq-dev"]
